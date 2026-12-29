@@ -1,0 +1,31 @@
+version: 1
+project:
+  title: CEMS Fire Notebooks
+  description: Examples for accessing and visualising CEMS Fire Historical data.
+  exclude:
+    - venv/**
+    - cache/**
+    - _build/**
+  toc:
+    - file: index.md
+    - title: Maps
+      children:
+        - file: Plot Global from NetCDF.ipynb
+          title: Global map from NetCDF
+        - file: fire_timechunked_dataset.ipynb
+          title: Daily maps from time-chunked ARCO
+        - file: book_europe_bars.ipynb
+          title: Interactive European 3D bars
+          children:
+            - file: fwi_europe_bars.ipynb
+              title: Live bar-map notebook
+    - title: Time series and climatology
+      children:
+        - file: fire_geochunked_dataset.ipynb
+          title: Time series from geo-chunked ARCO
+        - file: fire_time_arco_zarr_timeseries.ipynb
+          title: ARCO Zarr time series
+        - file: europe_daily_climatology.ipynb
+          title: European daily climatology
+site:
+  template: book-theme
